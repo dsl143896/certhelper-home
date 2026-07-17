@@ -6,6 +6,6 @@
 
 **为了持续维护和更新这个工具，我开通了爱发电赞助页面：**
 
-👉 **[点此前往我的爱发电主页：https://www.ifdian.net/a/zhendujiaoshou]**
+👉 **[点此前往我的爱发电主页：https://ifdian.net/a/zhendujiaoshou]**
 
 感谢你的支持！(*如果你有意见或建议，欢迎在本仓库提 Issue*)。
